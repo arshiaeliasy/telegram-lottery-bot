@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+.git/
+.gitignore
+tests/
+README.md
+demo-proof.json

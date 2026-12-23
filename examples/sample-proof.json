@@ -1,0 +1,93 @@
+{
+  "campaign_code": "abc1234",
+  "campaign_title": "دمو",
+  "status": "drawn",
+  "entries_count": 12,
+  "winners_count": 3,
+  "entries_hash": "d2828ff3e210cc721a514253803d898e01d9fe365df8db843e7419b57472ef3b",
+  "seed_hash": "6a8eb50c9518978d174dc1c81c99b718e6ff5c89b38a3ad1de6af0f0ef2364c5",
+  "seed": "2ce70e126ca223febdc4bf8c0e304c2eea259e56fee3e225e4e166e28c01478f",
+  "algorithm": "sha256-counter-stream + fisher-yates (rejection sampling)",
+  "entries": [
+    {
+      "pos": 0,
+      "user_id": 5000,
+      "username": "u0"
+    },
+    {
+      "pos": 1,
+      "user_id": 5001,
+      "username": "u1"
+    },
+    {
+      "pos": 2,
+      "user_id": 5002,
+      "username": "u2"
+    },
+    {
+      "pos": 3,
+      "user_id": 5003,
+      "username": "u3"
+    },
+    {
+      "pos": 4,
+      "user_id": 5004,
+      "username": "u4"
+    },
+    {
+      "pos": 5,
+      "user_id": 5005,
+      "username": "u5"
+    },
+    {
+      "pos": 6,
+      "user_id": 5006,
+      "username": "u6"
+    },
+    {
+      "pos": 7,
+      "user_id": 5007,
+      "username": "u7"
+    },
+    {
+      "pos": 8,
+      "user_id": 5008,
+      "username": "u8"
+    },
+    {
+      "pos": 9,
+      "user_id": 5009,
+      "username": "u9"
+    },
+    {
+      "pos": 10,
+      "user_id": 5010,
+      "username": "u10"
+    },
+    {
+      "pos": 11,
+      "user_id": 5011,
+      "username": "u11"
+    }
+  ],
+  "winners": [
+    {
+      "rank": 1,
+      "pos": 11,
+      "user_id": 5011,
+      "prize": "CODE-1"
+    },
+    {
+      "rank": 2,
+      "pos": 2,
+      "user_id": 5002,
+      "prize": "CODE-2"
+    },
+    {
+      "rank": 3,
+      "pos": 10,
+      "user_id": 5010,
+      "prize": "CODE-3"
+    }
+  ]
+}
